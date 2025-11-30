@@ -1,0 +1,112 @@
+Entity,Code,Year,Nuclear (% equivalent primary energy),Status,Label
+Africa,,2024,0.31138286,,
+Africa (EI),,2024,0.31138286,,
+Algeria,DZA,2024,0.0,0,None
+Argentina,ARG,2024,2.6138103,2,Active
+Asia,,2024,2.1703966,,
+Asia Pacific (EI),,2024,2.3905928,,
+Australia,AUS,2024,0.0,0,None
+Austria,AUT,2024,0.0,0,None
+Azerbaijan,AZE,2024,0.0,0,None
+Bangladesh,BGD,2024,0.0,0,None
+Belarus,BLR,2024,12.240607,2,Active
+Belgium,BEL,2024,11.905215,2,Active
+Brazil,BRA,2024,1.0058181,2,Active
+Bulgaria,BGR,2024,20.279612,2,Active
+CIS (EI),,2024,4.8888884,,
+Canada,CAN,2024,5.4539995,2,Active
+Central America (EI),,2024,0.0,,
+Chile,CHL,2024,0.0,0,None
+China,CHN,2024,2.268363,2,Active
+Colombia,COL,2024,0.0,0,None
+Croatia,HRV,2024,0.0,0,None
+Cyprus,CYP,2024,0.0,0,None
+Czechia,CZE,2024,18.567598,2,Active
+Denmark,DNK,2024,0.0,0,None
+Eastern Africa (EI),,2024,0.0,,
+Ecuador,ECU,2024,0.0,0,None
+Egypt,EGY,2024,0.0,0,None
+Estonia,EST,2024,0.0,0,None
+Europe,,2024,8.399057,,
+Europe (EI),,2024,8.600651,,
+European Union (27),,2024,10.094642,,
+Finland,FIN,2024,24.333076,2,Active
+France,FRA,2024,37.398544,2,Active
+Germany,DEU,2024,0.0,1,Stopped
+Greece,GRC,2024,0.0,0,None
+High-income countries,,2024,6.776192,,
+Hong Kong,HKG,2024,0.0,0,None
+Hungary,HUN,2024,15.112636,2,Active
+Iceland,ISL,2024,0.0,0,None
+India,IND,2024,1.1832421,2,Active
+Indonesia,IDN,2024,0.0,0,None
+Iran,IRN,2024,0.49955505,2,Active
+Iraq,IRQ,2024,0.0,0,None
+Ireland,IRL,2024,0.0,0,None
+Israel,ISR,2024,0.0,0,None
+Italy,ITA,2024,0.0,1,Stopped
+Japan,JPN,2024,4.348108,2,Active
+Kazakhstan,KAZ,2024,0.0,1,Stopped
+Kuwait,KWT,2024,0.0,0,None
+Latvia,LVA,2024,0.0,0,None
+Lithuania,LTU,2024,0.0,1,Stopped
+Lower-middle-income countries,,2024,1.1119096,,
+Luxembourg,LUX,2024,0.0,0,None
+Malaysia,MYS,2024,0.0,0,None
+Mexico,MEX,2024,1.3041652,2,Active
+Middle Africa (EI),,2024,0.0,,
+Middle East (EI),,2024,1.0100236,,
+Morocco,MAR,2024,0.0,0,None
+Netherlands,NLD,2024,0.9510463,2,Active
+New Zealand,NZL,2024,0.0,0,None
+Non-OECD (EI),,2024,2.054346,,
+North America,,2024,6.699629,,
+North America (EI),,2024,6.9168715,,
+North Macedonia,MKD,2024,0.0,0,None
+Norway,NOR,2024,0.0,0,None
+OECD (EI),,2024,7.158128,,
+Oceania,,2024,0.0,,
+Oman,OMN,2024,0.0,0,None
+Other Asia Pacific (EI),,2024,0.0,,
+Other CIS (EI),,2024,2.9449403,,
+Other Caribbean (EI),,2024,0.0,,
+Other Europe (EI),,2024,0.0,,
+Other Middle East (EI),,2024,0.0,,
+Other Northern Africa (EI),,2024,0.0,,
+Other South America (EI),,2024,0.0,,
+Other Southern Africa (EI),,2024,0.0,,
+Pakistan,PAK,2024,6.3126893,2,Active
+Peru,PER,2024,0.0,0,None
+Philippines,PHL,2024,0.0,0,None
+Poland,POL,2024,0.0,0,None
+Portugal,PRT,2024,0.0,0,None
+Qatar,QAT,2024,0.0,0,None
+Romania,ROU,2024,7.5769696,2,Active
+Russia,RUS,2024,5.8412414,2,Active
+Saudi Arabia,SAU,2024,0.0,0,None
+Singapore,SGP,2024,0.0,0,None
+Slovakia,SVK,2024,24.822098,2,Active
+Slovenia,SVN,2024,18.29296,2,Active
+South Africa,ZAF,2024,1.3995658,2,Active
+South America,,2024,0.8448375,,
+South Korea,KOR,2024,12.786815,2,Active
+South and Central America (EI),,2024,0.74169075,,
+Spain,ESP,2024,8.333072,2,Active
+Sri Lanka,LKA,2024,0.0,0,None
+Sweden,SWE,2024,20.892237,2,Active
+Switzerland,CHE,2024,16.95988,2,Active
+Taiwan,TWN,2024,2.3789423,2,Active
+Thailand,THA,2024,0.0,0,None
+Trinidad and Tobago,TTO,2024,0.0,0,None
+Turkey,TUR,2024,0.0,0,None
+Turkmenistan,TKM,2024,0.0,0,None
+Ukraine,UKR,2024,21.69696,2,Active
+United Arab Emirates,ARE,2024,6.527755,2,Active
+United Kingdom,GBR,2024,5.164468,2,Active
+United States,USA,2024,7.6193223,2,Active
+Upper-middle-income countries,,2024,1.8854877,,
+Uzbekistan,UZB,2024,0.0,0,None
+Venezuela,VEN,2024,0.0,0,None
+Vietnam,VNM,2024,0.0,0,None
+Western Africa (EI),,2024,0.0,,
+World,OWID_WRL,2024,3.9206746,2,Active
